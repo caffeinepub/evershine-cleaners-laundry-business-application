@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, handling routing between landing page, customer dashboard, admin dashboard, and payment pages with authentication and profile setup logic using proper React component naming conventions.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including customer profiles, orders, services, analytics, and Stripe payment integration with proper state management and cache invalidation.",
+  "frontend/src/pages/LandingPage.tsx": "Public-facing landing page showcasing Evershine Cleaners branding, services, features, and pricing with call-to-action buttons for user login.",
+  "frontend/src/pages/CustomerDashboard.tsx": "Customer portal with tabbed interface for booking services, tracking active orders, and viewing order history with status badges using proper OrderStatus enum values.",
+  "frontend/src/pages/AdminDashboard.tsx": "Admin dashboard displaying business analytics, order management, customer management, and service management with overview metrics and tabbed navigation.",
+  "frontend/src/pages/PaymentSuccess.tsx": "Payment confirmation page displayed after successful Stripe checkout with auto-redirect to dashboard.",
+  "frontend/src/pages/PaymentFailure.tsx": "Payment failure page displayed when Stripe checkout is cancelled or fails with options to retry or return to dashboard.",
+  "frontend/src/components/Header.tsx": "Application header with Evershine Cleaners branding, user profile display, and logout functionality.",
+  "frontend/src/components/Footer.tsx": "Application footer with copyright notice and caffeine.ai attribution.",
+  "frontend/src/components/ProfileSetup.tsx": "Profile setup form for new users to enter their name, email, phone, and delivery address on first login.",
+  "frontend/src/components/BookingForm.tsx": "Service booking form allowing customers to select service type, schedule pickup/delivery times, view estimated cost, and proceed to Stripe payment using proper OrderStatus enum values.",
+  "frontend/src/components/OrderTracking.tsx": "Order tracking component displaying order progress with visual status indicators, progress bar, and pickup/delivery information using proper OrderStatus enum values.",
+  "frontend/src/components/OrderManagement.tsx": "Admin component for viewing all orders in a table with filtering by status and ability to update order status using proper OrderStatus enum values.",
+  "frontend/src/components/CustomerManagement.tsx": "Admin component displaying all customer profiles with contact information and registration dates in a table format.",
+  "frontend/src/components/ServiceManagement.tsx": "Admin component for managing service offerings with ability to edit service names, descriptions, and pricing.",
+  "frontend/src/components/StripeSetup.tsx": "Admin setup component for configuring Stripe payment integration with secret key and allowed countries.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for laundry business theme using light blues (hue 210-240) and whites for professional, clean aesthetic."
+}
